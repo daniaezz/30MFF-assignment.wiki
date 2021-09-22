@@ -2,7 +2,7 @@ Project Name: Exploring cultures
 
 Project Description: what is the project, what is the overall concept and theme, and what kind of experience you were striving to create.
 
-This project focuses on exploring cultures in NYUAD. The video follows Daeun and myself showcasing different parts of our cultures through our drawings. While thinking of a theme, I struggled to find a theme that represented both South Korea and Egypt, so I decided to use NYUAD as the theme, and hence the purple colours. I wanted to create a website where the user is able to interact with the website instead of showcasing the information in a bland and boring manner. I wanted to represent and summarise the information on the website in such a way that made it easy for the user to folow along without being bored out.
+This project focuses on exploring cultures in NYUAD. The video follows Daeun and myself showcasing different parts of our cultures through our drawings. While thinking of a theme, I struggled to find a theme that represented both South Korea and Egypt, so I decided to use NYUAD as the theme, and hence the purple colours. I wanted to create a website where the user is able to interact with the website instead of showcasing the information in a bland and boring manner. I wanted to represent and summarise the information on the website in such a way that made it easy for the user to follow along without being bored out. I decided on a minimalist look for the website as to not distract the user from understanding the information presented to them. 
 
 Process: How did you go about implementing the concept.
 
